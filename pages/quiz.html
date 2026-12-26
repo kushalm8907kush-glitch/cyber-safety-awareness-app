@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive Cyber Safety Awareness Quiz with instant explanations and final score summary." />
+  <title>Awareness Quiz | Cyber Safety &amp; Digital Fraud Awareness App</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-helpline-bar">
+    <div class="container">
+      <div class="helpline-highlight">
+        <span class="helpline-badge">1930</span>
+        <span>National Cyber Financial Fraud Helpline (India) &bull; Report at <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
+      </div>
+      <div class="a11y-controls">
+        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false">Larger Text (A+)</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">CyberGuard India</span>
+          <span class="brand-subtitle">VTU Community Project (1BCP308)</span>
+        </span>
+      </a>
+
+      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
+        <span>Menu</span>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul id="navList" class="nav-list">
+          <li><a class="nav-link" href="../index.html">Home</a></li>
+          <li><a class="nav-link" href="scams.html">Online Scams</a></li>
+          <li><a class="nav-link" href="payment-safety.html">Payment Safety</a></li>
+          <li><a class="nav-link" href="social-media.html">Social Media</a></li>
+          <li><a class="nav-link" href="safety-tips.html">Safety Tips</a></li>
+          <li><a class="nav-link active" href="quiz.html">Quiz</a></li>
+          <li><a class="nav-link" href="report.html">Report Fraud</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="../index.html">Home</a> / Awareness Quiz</div>
+      <h1>Cyber Safety Awareness Quiz</h1>
+      <p>Answer 10 realistic scenario questions to check how well you can spot online scams, protect digital payments, and respond safely.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div id="quizApp" class="quiz-container">
+        <p>Loading quiz...</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>CyberGuard India</h3>
+          <p style="font-size: 0.92rem; max-width: 42ch;">
+            An educational demo web application developed for the <strong>VTU Community Project (1BCP308)</strong>.
+          </p>
+        </div>
+        <div>
+          <h4>Modules</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home Page</a></li>
+            <li><a href="scams.html">Types of Online Scams</a></li>
+            <li><a href="payment-safety.html">Digital Payment Safety</a></li>
+            <li><a href="social-media.html">Social Media Safety</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>More Resources</h4>
+          <ul class="footer-links">
+            <li><a href="safety-tips.html">Cyber Safety Tips</a></li>
+            <li><a href="quiz.html">Awareness Quiz</a></li>
+            <li><a href="report.html">Cybercrime Reporting (1930)</a></li>
+            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">cybercrime.gov.in (Official)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Educational Demo &bull; VTU Community Project (1BCP308)</span>
+        <span>Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/quiz.js"></script>
+</body>
+</html>
