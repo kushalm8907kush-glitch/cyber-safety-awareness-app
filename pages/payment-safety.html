@@ -8,16 +8,16 @@
   <link rel="stylesheet" href="../css/styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
 
   <div class="top-helpline-bar">
     <div class="container">
       <div class="helpline-highlight">
         <span class="helpline-badge">1930</span>
-        <span>National Cyber Financial Fraud Helpline (India) &bull; Report at <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
+        <span><span data-i18n="top_helpline_text">National Cyber Financial Fraud Helpline (India) &bull; Report at</span> <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
       </div>
       <div class="a11y-controls">
-        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false">Larger Text (A+)</button>
+        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false" data-i18n="a11y_larger">Larger Text (A+)</button>
       </div>
     </div>
   </div>
@@ -32,34 +32,41 @@
           </svg>
         </span>
         <span class="brand-text">
-          <span class="brand-title">CyberGuard India</span>
-          <span class="brand-subtitle">VTU Community Project (1BCP308)</span>
+          <span class="brand-title" data-i18n="brand_title">CyberGuard India</span>
+          <span class="brand-subtitle" data-i18n="brand_subtitle">VTU Community Project (1BCP308)</span>
         </span>
       </a>
 
-      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
-        <span>Menu</span>
-      </button>
-
       <nav aria-label="Primary navigation">
         <ul id="navList" class="nav-list">
-          <li><a class="nav-link" href="../index.html">Home</a></li>
-          <li><a class="nav-link" href="scams.html">Online Scams</a></li>
-          <li><a class="nav-link active" href="payment-safety.html">Payment Safety</a></li>
-          <li><a class="nav-link" href="social-media.html">Social Media</a></li>
-          <li><a class="nav-link" href="safety-tips.html">Safety Tips</a></li>
-          <li><a class="nav-link" href="quiz.html">Quiz</a></li>
-          <li><a class="nav-link" href="report.html">Report Fraud</a></li>
+          <li><a class="nav-link" href="../index.html" data-i18n="nav_home">Home</a></li>
+          <li><a class="nav-link" href="scams.html" data-i18n="nav_scams">Online Scams</a></li>
+          <li><a class="nav-link active" href="payment-safety.html" data-i18n="nav_payment">Payment Safety</a></li>
+          <li><a class="nav-link" href="social-media.html" data-i18n="nav_social">Social Media</a></li>
+          <li><a class="nav-link" href="safety-tips.html" data-i18n="nav_tips">Safety Tips</a></li>
+          <li><a class="nav-link" href="quiz.html" data-i18n="nav_quiz">Quiz</a></li>
+          <li><a class="nav-link" href="report.html" data-i18n="nav_report">Report Fraud</a></li>
         </ul>
       </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+
+        <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
+          <span data-i18n="menu_btn">Menu</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <section class="page-header">
     <div class="container">
-      <div class="breadcrumb"><a href="../index.html">Home</a> / Digital Payment Safety</div>
-      <h1>Digital Payment Safety</h1>
-      <p>Simple, practical rules for using UPI apps, net banking, and debit/credit cards without falling into common traps.</p>
+      <div class="breadcrumb" data-i18n-html="pay_bc"><a href="../index.html">Home</a> / Digital Payment Safety</div>
+      <h1 data-i18n="pay_h1">Digital Payment Safety</h1>
+      <p data-i18n="pay_p">Simple, practical rules for using UPI apps, net banking, and debit/credit cards without falling into common traps.</p>
     </div>
   </section>
 
@@ -68,35 +75,35 @@
       <div class="container">
         <div class="grid grid-3">
           <article class="card">
-            <span class="tag tag-blue">1. UPI Safety</span>
-            <h3>Protect Every UPI Transaction</h3>
+            <span class="tag tag-blue" data-i18n="pay_c1_tag">1. UPI Safety</span>
+            <h3 data-i18n="pay_c1_h3">Protect Every UPI Transaction</h3>
             <ul class="check-list">
-              <li><strong>PIN = Pay Only:</strong> You only enter your UPI PIN when sending money, never when receiving it.</li>
-              <li><strong>Check Receiver Name:</strong> Before tapping Pay, verify the recipient's registered name on screen.</li>
-              <li><strong>Beware Collect Requests:</strong> Decline any unexpected "Request Money" notification.</li>
-              <li><strong>Lock Your App:</strong> Enable fingerprint, face lock, or a strong app PIN on Google Pay, PhonePe, or Paytm.</li>
+              <li data-i18n-html="pay_c1_li1"><strong>PIN = Pay Only:</strong> You only enter your UPI PIN when sending money, never when receiving it.</li>
+              <li data-i18n-html="pay_c1_li2"><strong>Check Receiver Name:</strong> Before tapping Pay, verify the recipient's registered name on screen.</li>
+              <li data-i18n-html="pay_c1_li3"><strong>Beware Collect Requests:</strong> Decline any unexpected "Request Money" notification.</li>
+              <li data-i18n-html="pay_c1_li4"><strong>Lock Your App:</strong> Enable fingerprint, face lock, or a strong app PIN on Google Pay, PhonePe, or Paytm.</li>
             </ul>
           </article>
 
           <article class="card">
-            <span class="tag tag-blue">2. Online Banking</span>
-            <h3>Net Banking Precautions</h3>
+            <span class="tag tag-blue" data-i18n="pay_c2_tag">2. Online Banking</span>
+            <h3 data-i18n="pay_c2_h3">Net Banking Precautions</h3>
             <ul class="check-list">
-              <li><strong>Type Official URLs:</strong> Never log in to net banking through links in SMS, emails, or Google Ads.</li>
-              <li><strong>Avoid Public Wi-Fi:</strong> Do not use railway station, cafe, or mall Wi-Fi for banking transfers.</li>
-              <li><strong>Enable SMS &amp; Email Alerts:</strong> Instant alerts help you spot unauthorized debits right away.</li>
-              <li><strong>Log Out Properly:</strong> Always click "Log Out" and close the browser after using net banking.</li>
+              <li data-i18n-html="pay_c2_li1"><strong>Type Official URLs:</strong> Never log in to net banking through links in SMS, emails, or Google Ads.</li>
+              <li data-i18n-html="pay_c2_li2"><strong>Avoid Public Wi-Fi:</strong> Do not use railway station, cafe, or mall Wi-Fi for banking transfers.</li>
+              <li data-i18n-html="pay_c2_li3"><strong>Enable SMS &amp; Email Alerts:</strong> Instant alerts help you spot unauthorized debits right away.</li>
+              <li data-i18n-html="pay_c2_li4"><strong>Log Out Properly:</strong> Always click "Log Out" and close the browser after using net banking.</li>
             </ul>
           </article>
 
           <article class="card">
-            <span class="tag tag-safe">3. Safe Transactions</span>
-            <h3>Smart Everyday Habits</h3>
+            <span class="tag tag-safe" data-i18n="pay_c3_tag">3. Safe Transactions</span>
+            <h3 data-i18n="pay_c3_h3">Smart Everyday Habits</h3>
             <ul class="check-list">
-              <li><strong>Set Daily Limits:</strong> Keep a lower daily UPI/card limit in your bank app for routine spending.</li>
-              <li><strong>Verify HTTPS &amp; Lock Icon:</strong> Only enter card details on trusted shopping websites.</li>
-              <li><strong>Never Save CVV:</strong> Decline browser prompts to save your 3-digit CVV or card PIN.</li>
-              <li><strong>Check Official Balance:</strong> Confirm received money in your bank app, not from someone's screenshot.</li>
+              <li data-i18n-html="pay_c3_li1"><strong>Set Daily Limits:</strong> Keep a lower daily UPI/card limit in your bank app for routine spending.</li>
+              <li data-i18n-html="pay_c3_li2"><strong>Verify HTTPS &amp; Lock Icon:</strong> Only enter card details on trusted shopping websites.</li>
+              <li data-i18n-html="pay_c3_li3"><strong>Never Save CVV:</strong> Decline browser prompts to save your 3-digit CVV or card PIN.</li>
+              <li data-i18n-html="pay_c3_li4"><strong>Check Official Balance:</strong> Confirm received money in your bank app, not from someone's screenshot.</li>
             </ul>
           </article>
         </div>
@@ -106,28 +113,28 @@
     <section class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <h2>Do's and Don'ts for Digital Payments</h2>
-          <p>Quick reference guide you can save or share with elderly family members.</p>
+          <h2 data-i18n="pay_dd_h2">Do's and Don'ts for Digital Payments</h2>
+          <p data-i18n="pay_dd_p">Quick reference guide you can save or share with elderly family members.</p>
         </div>
 
         <div class="grid grid-2">
           <div class="callout callout-safe">
-            <h3>DO These Every Time</h3>
+            <h3 data-i18n="pay_do_h3">DO These Every Time</h3>
             <ul class="check-list">
-              <li>Verify the shopkeeper's name shown after scanning a QR code.</li>
-              <li>Keep your bank's official customer care number saved from the back of your debit card or passbook.</li>
-              <li>Use a separate low-balance bank account for small online shopping if possible.</li>
-              <li>Check your bank statement once a week for unfamiliar charges.</li>
+              <li data-i18n="pay_do_li1">Verify the shopkeeper's name shown after scanning a QR code.</li>
+              <li data-i18n="pay_do_li2">Keep your bank's official customer care number saved from the back of your debit card or passbook.</li>
+              <li data-i18n="pay_do_li3">Use a separate low-balance bank account for small online shopping if possible.</li>
+              <li data-i18n="pay_do_li4">Check your bank statement once a week for unfamiliar charges.</li>
             </ul>
           </div>
 
           <div class="callout callout-danger">
-            <h3>DO NOT Do These</h3>
+            <h3 data-i18n="pay_dont_h3">DO NOT Do These</h3>
             <ul class="cross-list">
-              <li>Never search for bank or UPI customer care numbers on random Google results or social media.</li>
-              <li>Never share your UPI PIN, ATM PIN, CVV, or OTP with anyone—even if they claim to be bank staff.</li>
-              <li>Never install remote screen-sharing apps (AnyDesk, TeamViewer, QuickSupport) when asked by a caller.</li>
-              <li>Never trust a payment screenshot alone without checking your actual bank balance.</li>
+              <li data-i18n="pay_dont_li1">Never search for bank or UPI customer care numbers on random Google results or social media.</li>
+              <li data-i18n="pay_dont_li2">Never share your UPI PIN, ATM PIN, CVV, or OTP with anyone—even if they claim to be bank staff.</li>
+              <li data-i18n="pay_dont_li3">Never install remote screen-sharing apps (AnyDesk, TeamViewer, QuickSupport) when asked by a caller.</li>
+              <li data-i18n="pay_dont_li4">Never trust a payment screenshot alone without checking your actual bank balance.</li>
             </ul>
           </div>
         </div>
@@ -137,37 +144,37 @@
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2>Common Payment Questions Answered</h2>
-          <p>Click any question below to read a simple explanation.</p>
+          <h2 data-i18n="pay_faq_h2">Common Payment Questions Answered</h2>
+          <p data-i18n="pay_faq_p">Click any question below to read a simple explanation.</p>
         </div>
 
         <div class="accordion">
           <div class="accordion-item">
             <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="pay-faq-1">
-              <span>Can someone steal money just by knowing my UPI ID or phone number?</span>
+              <span data-i18n="pay_faq1_q">Can someone steal money just by knowing my UPI ID or phone number?</span>
               <span class="accordion-icon" aria-hidden="true">+</span>
             </button>
-            <div id="pay-faq-1" class="accordion-panel">
+            <div id="pay-faq-1" class="accordion-panel" data-i18n="pay_faq1_a">
               No. Knowing your UPI ID or phone number only lets someone send you money or send a collect request. They cannot take money unless you approve a request and enter your secret UPI PIN.
             </div>
           </div>
 
           <div class="accordion-item">
             <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="pay-faq-2">
-              <span>What should I do if I enter my UPI PIN on a suspicious request by mistake?</span>
+              <span data-i18n="pay_faq2_q">What should I do if I enter my UPI PIN on a suspicious request by mistake?</span>
               <span class="accordion-icon" aria-hidden="true">+</span>
             </button>
-            <div id="pay-faq-2" class="accordion-panel">
+            <div id="pay-faq-2" class="accordion-panel" data-i18n-html="pay_faq2_a">
               Act immediately: call <strong>1930</strong>, contact your bank's fraud helpline to freeze your account or UPI ID, and file a report at <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">cybercrime.gov.in</a>.
             </div>
           </div>
 
           <div class="accordion-item">
             <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="pay-faq-3">
-              <span>Is it safe to use tap-to-pay (NFC) on debit/credit cards?</span>
+              <span data-i18n="pay_faq3_q">Is it safe to use tap-to-pay (NFC) on debit/credit cards?</span>
               <span class="accordion-icon" aria-hidden="true">+</span>
             </button>
-            <div id="pay-faq-3" class="accordion-panel">
+            <div id="pay-faq-3" class="accordion-panel" data-i18n="pay_faq3_a">
               Yes, when you keep your card secure. For extra safety, use your bank's mobile app to set a small contactless transaction limit or turn off international/online transactions when not needed.
             </div>
           </div>
@@ -180,37 +187,39 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3>CyberGuard India</h3>
-          <p style="font-size: 0.92rem; max-width: 42ch;">
+          <h3 data-i18n="brand_title">CyberGuard India</h3>
+          <p style="font-size: 0.92rem; max-width: 42ch;" data-i18n-html="footer_desc_short">
             An educational demo web application developed for the <strong>VTU Community Project (1BCP308)</strong>.
           </p>
         </div>
         <div>
-          <h4>Modules</h4>
+          <h4 data-i18n="footer_modules">Modules</h4>
           <ul class="footer-links">
-            <li><a href="../index.html">Home Page</a></li>
-            <li><a href="scams.html">Types of Online Scams</a></li>
-            <li><a href="payment-safety.html">Digital Payment Safety</a></li>
-            <li><a href="social-media.html">Social Media Safety</a></li>
+            <li><a href="../index.html" data-i18n="footer_link_home">Home Page</a></li>
+            <li><a href="scams.html" data-i18n="footer_link_scams">Types of Online Scams</a></li>
+            <li><a href="payment-safety.html" data-i18n="footer_link_payment">Digital Payment Safety</a></li>
+            <li><a href="social-media.html" data-i18n="footer_link_social">Social Media Safety</a></li>
           </ul>
         </div>
         <div>
-          <h4>More Resources</h4>
+          <h4 data-i18n="footer_resources">More Resources</h4>
           <ul class="footer-links">
-            <li><a href="safety-tips.html">Cyber Safety Tips</a></li>
-            <li><a href="quiz.html">Awareness Quiz</a></li>
-            <li><a href="report.html">Cybercrime Reporting (1930)</a></li>
-            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">cybercrime.gov.in (Official)</a></li>
+            <li><a href="safety-tips.html" data-i18n="footer_link_tips">Cyber Safety Tips</a></li>
+            <li><a href="quiz.html" data-i18n="footer_link_quiz">Awareness Quiz</a></li>
+            <li><a href="report.html" data-i18n="footer_link_report">Cybercrime Reporting (1930)</a></li>
+            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" data-i18n="footer_link_portal">cybercrime.gov.in (Official)</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>Educational Demo &bull; VTU Community Project (1BCP308)</span>
-        <span>Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
+        <span data-i18n="footer_bottom_left">Educational Demo &bull; VTU Community Project (1BCP308)</span>
+        <span data-i18n-html="footer_bottom_right">Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
       </div>
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/main.js"></script>
+  <script src="../js/voice-assistant.js"></script>
 </body>
 </html>

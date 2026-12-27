@@ -43,7 +43,7 @@
   --danger-accent: #ef4444;
 
   /* Typography & Layout */
-  --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Noto Sans Kannada", "Nirmala UI", "Tunga", "Kedage", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --container-max: 1180px;
   --radius-sm: 8px;
   --radius-md: 12px;
@@ -1138,5 +1138,341 @@ a:hover {
 
   .quiz-container {
     padding: 1.25rem;
+  }
+}
+
+/* ==========================================================================
+   Language Selector in Navigation Bar
+   ========================================================================== */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  padding: 0.18rem;
+  gap: 0.15rem;
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  background: transparent;
+  color: var(--text-on-dark-muted);
+  border: none;
+  border-radius: 999px;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition);
+  white-space: nowrap;
+}
+
+.lang-btn:hover {
+  color: var(--white);
+}
+
+.lang-btn.active {
+  background: var(--blue-500);
+  color: var(--white);
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.35);
+}
+
+/* ==========================================================================
+   Floating Voice Assistant
+   ========================================================================== */
+.va-fab {
+  position: fixed;
+  right: 1.4rem;
+  bottom: 1.4rem;
+  z-index: 1500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: linear-gradient(135deg, var(--navy-900), var(--blue-600));
+  color: var(--white);
+  border: 2px solid rgba(147, 197, 253, 0.45);
+  border-radius: 999px;
+  padding: 0.85rem 1.2rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(6, 16, 33, 0.35);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.va-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.4);
+}
+
+.va-fab-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.25);
+}
+
+.va-panel {
+  position: fixed;
+  right: 1.4rem;
+  bottom: 5.4rem;
+  z-index: 1550;
+  width: min(410px, calc(100vw - 2rem));
+  max-height: min(620px, calc(100vh - 7rem));
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 48px rgba(6, 16, 33, 0.28);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.va-panel.open {
+  display: flex;
+  animation: fadeUp 0.22s ease both;
+}
+
+.va-header {
+  background: linear-gradient(135deg, var(--navy-950), var(--navy-800));
+  color: var(--white);
+  padding: 0.95rem 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.va-header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.va-header h2 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.va-header-sub {
+  font-size: 0.76rem;
+  color: var(--text-on-dark-muted);
+}
+
+.va-close-btn {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  width: 32px;
+  height: 32px;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.va-close-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.va-disclaimer {
+  background: var(--warn-bg);
+  border-bottom: 1px solid var(--warn-border);
+  color: var(--warn-text);
+  font-size: 0.78rem;
+  padding: 0.55rem 1rem;
+  line-height: 1.4;
+}
+
+.va-body {
+  padding: 0.9rem 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+  background: #f8fafc;
+}
+
+.va-chips-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--navy-800);
+  margin: 0;
+}
+
+.va-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.va-chip {
+  background: var(--white);
+  color: var(--navy-800);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  padding: 0.3rem 0.68rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.va-chip:hover {
+  background: var(--blue-50);
+  border-color: var(--blue-400);
+}
+
+.va-message-box {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.9rem;
+  font-size: 0.88rem;
+}
+
+.va-message-box.va-user-box {
+  background: var(--blue-50);
+  border-color: #bfdbfe;
+}
+
+.va-message-box strong {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--navy-700);
+  margin-bottom: 0.25rem;
+}
+
+.va-message-box p {
+  margin: 0;
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.va-status {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--blue-600);
+  min-height: 1.2em;
+}
+
+.va-status.listening {
+  color: var(--danger-text);
+}
+
+.va-footer {
+  border-top: 1px solid var(--border-color);
+  background: var(--white);
+  padding: 0.8rem 1rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.va-mic-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.va-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.52rem 0.85rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background var(--transition), opacity var(--transition);
+}
+
+.va-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.va-btn-start {
+  background: var(--blue-600);
+  color: var(--white);
+  flex: 1;
+}
+
+.va-btn-start:hover:not(:disabled) {
+  background: var(--blue-500);
+}
+
+.va-btn-stop {
+  background: var(--danger-accent);
+  color: var(--white);
+}
+
+.va-btn-speak {
+  background: var(--bg-light);
+  color: var(--navy-900);
+  border-color: var(--border-color);
+}
+
+.va-input-row {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.va-text-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.55rem 0.75rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  font-size: 0.86rem;
+  font-family: var(--font-sans);
+}
+
+.va-send-btn {
+  background: var(--navy-900);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.9rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+
+.va-send-btn:hover {
+  background: var(--navy-700);
+}
+
+@media (max-width: 640px) {
+  .va-fab {
+    right: 1rem;
+    bottom: 1rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .va-panel {
+    right: 1rem;
+    bottom: 4.8rem;
+    width: calc(100vw - 2rem);
   }
 }

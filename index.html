@@ -8,17 +8,17 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
 
   <!-- Top Emergency & Accessibility Bar -->
   <div class="top-helpline-bar">
     <div class="container">
       <div class="helpline-highlight">
         <span class="helpline-badge">1930</span>
-        <span>National Cyber Financial Fraud Helpline (India) &bull; Report at <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
+        <span><span data-i18n="top_helpline_text">National Cyber Financial Fraud Helpline (India) &bull; Report at</span> <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
       </div>
       <div class="a11y-controls">
-        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false">Larger Text (A+)</button>
+        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false" data-i18n="a11y_larger">Larger Text (A+)</button>
       </div>
     </div>
   </div>
@@ -34,26 +34,33 @@
           </svg>
         </span>
         <span class="brand-text">
-          <span class="brand-title">CyberGuard India</span>
-          <span class="brand-subtitle">VTU Community Project (1BCP308)</span>
+          <span class="brand-title" data-i18n="brand_title">CyberGuard India</span>
+          <span class="brand-subtitle" data-i18n="brand_subtitle">VTU Community Project (1BCP308)</span>
         </span>
       </a>
 
-      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
-        <span>Menu</span>
-      </button>
-
       <nav aria-label="Primary navigation">
         <ul id="navList" class="nav-list">
-          <li><a class="nav-link active" href="index.html">Home</a></li>
-          <li><a class="nav-link" href="pages/scams.html">Online Scams</a></li>
-          <li><a class="nav-link" href="pages/payment-safety.html">Payment Safety</a></li>
-          <li><a class="nav-link" href="pages/social-media.html">Social Media</a></li>
-          <li><a class="nav-link" href="pages/safety-tips.html">Safety Tips</a></li>
-          <li><a class="nav-link" href="pages/quiz.html">Quiz</a></li>
-          <li><a class="nav-link" href="pages/report.html">Report Fraud</a></li>
+          <li><a class="nav-link active" href="index.html" data-i18n="nav_home">Home</a></li>
+          <li><a class="nav-link" href="pages/scams.html" data-i18n="nav_scams">Online Scams</a></li>
+          <li><a class="nav-link" href="pages/payment-safety.html" data-i18n="nav_payment">Payment Safety</a></li>
+          <li><a class="nav-link" href="pages/social-media.html" data-i18n="nav_social">Social Media</a></li>
+          <li><a class="nav-link" href="pages/safety-tips.html" data-i18n="nav_tips">Safety Tips</a></li>
+          <li><a class="nav-link" href="pages/quiz.html" data-i18n="nav_quiz">Quiz</a></li>
+          <li><a class="nav-link" href="pages/report.html" data-i18n="nav_report">Report Fraud</a></li>
         </ul>
       </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+
+        <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
+          <span data-i18n="menu_btn">Menu</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -62,15 +69,15 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="fade-up">
-          <span class="hero-badge">VTU Community Project &bull; Course Code: 1BCP308</span>
-          <h1>Cyber Safety and Digital Fraud Awareness App</h1>
-          <p>
+          <span class="hero-badge" data-i18n="home_badge">VTU Community Project &bull; Course Code: 1BCP308</span>
+          <h1 data-i18n="home_h1">Cyber Safety and Digital Fraud Awareness App</h1>
+          <p data-i18n-html="home_hero_desc">
             An easy-to-understand educational platform designed to help <strong>college students</strong> and <strong>senior citizens</strong> recognize online scams, protect digital payments, and practise safe online habits every day.
           </p>
           <div class="hero-actions">
-            <a href="pages/scams.html" class="btn btn-primary">Explore Online Scams</a>
-            <a href="pages/quiz.html" class="btn btn-outline-light">Take Awareness Quiz</a>
-            <a href="pages/report.html" class="btn btn-danger">Report Fraud (1930)</a>
+            <a href="pages/scams.html" class="btn btn-primary" data-i18n="home_cta_scams">Explore Online Scams</a>
+            <a href="pages/quiz.html" class="btn btn-outline-light" data-i18n="home_cta_quiz">Take Awareness Quiz</a>
+            <a href="pages/report.html" class="btn btn-danger" data-i18n="home_cta_report">Report Fraud (1930)</a>
           </div>
         </div>
 
@@ -79,12 +86,12 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
             </svg>
-            3 Golden Rules to Stay Safe
+            <span data-i18n="home_rules_title">3 Golden Rules to Stay Safe</span>
           </h2>
           <ul class="hero-stat-list">
-            <li><strong>1. Never Share OTP or PIN:</strong> No bank, police officer, or delivery agent ever needs your OTP, UPI PIN, or CVV.</li>
-            <li><strong>2. Pause Before You Pay:</strong> You never need to enter a UPI PIN or scan a QR code to <em>receive</em> money.</li>
-            <li><strong>3. Verify Urgent Requests:</strong> Scammers create panic. Always call the person or official helpline directly to confirm.</li>
+            <li data-i18n-html="home_rule_1"><strong>1. Never Share OTP or PIN:</strong> No bank, police officer, or delivery agent ever needs your OTP, UPI PIN, or CVV.</li>
+            <li data-i18n-html="home_rule_2"><strong>2. Pause Before You Pay:</strong> You never need to enter a UPI PIN or scan a QR code to <em>receive</em> money.</li>
+            <li data-i18n-html="home_rule_3"><strong>3. Verify Urgent Requests:</strong> Scammers create panic. Always call the person or official helpline directly to confirm.</li>
           </ul>
         </aside>
       </div>
@@ -94,22 +101,22 @@
     <section class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <h2>About This Community Project</h2>
-          <p>
+          <h2 data-i18n="home_about_h2">About This Community Project</h2>
+          <p data-i18n="home_about_p">
             Digital payments, smartphones, and social media have made life convenient—but online fraudsters increasingly target both young students and older adults. This project bridges the awareness gap with simple, practical guidance.
           </p>
         </div>
 
         <div class="grid grid-2">
           <div class="callout callout-info">
-            <h3>For College Students</h3>
-            <p>
+            <h3 data-i18n="home_students_h3">For College Students</h3>
+            <p data-i18n="home_students_p">
               Learn how to spot fake internship offers, fraudulent scholarship fee requests, phishing links on campus groups, social media account cloning, and unsafe app downloads.
             </p>
           </div>
           <div class="callout callout-safe">
-            <h3>For Senior Citizens</h3>
-            <p>
+            <h3 data-i18n="home_seniors_h3">For Senior Citizens</h3>
+            <p data-i18n-html="home_seniors_p">
               Clear, jargon-free steps to handle suspicious phone calls, fake KYC messages, "digital arrest" threats, and safe UPI or net banking usage—with an optional <strong>Larger Text (A+)</strong> button at the top.
             </p>
           </div>
@@ -121,8 +128,8 @@
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2>Explore All Learning Modules</h2>
-          <p>Choose any module below to learn how scams work, how to protect your accounts, and how to test your knowledge.</p>
+          <h2 data-i18n="home_modules_h2">Explore All Learning Modules</h2>
+          <p data-i18n="home_modules_p">Choose any module below to learn how scams work, how to protect your accounts, and how to test your knowledge.</p>
         </div>
 
         <div class="grid grid-3">
@@ -133,10 +140,10 @@
                 <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
               </svg>
             </div>
-            <span class="tag tag-danger">Module 2</span>
-            <h3>Types of Online Scams</h3>
-            <p>Understand phishing attacks, OTP fraud, UPI tricks, fake calls, impersonation, and fake scholarship or internship messages.</p>
-            <a class="card-link" href="pages/scams.html">Learn About Scams &rarr;</a>
+            <span class="tag tag-danger" data-i18n="mod2_tag">Module 2</span>
+            <h3 data-i18n="mod2_h3">Types of Online Scams</h3>
+            <p data-i18n="mod2_p">Understand phishing attacks, OTP fraud, UPI tricks, fake calls, impersonation, and fake scholarship or internship messages.</p>
+            <a class="card-link" href="pages/scams.html" data-i18n="mod2_link">Learn About Scams &rarr;</a>
           </article>
 
           <article class="card">
@@ -145,10 +152,10 @@
                 <rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/>
               </svg>
             </div>
-            <span class="tag tag-blue">Module 3</span>
-            <h3>Digital Payment Safety</h3>
-            <p>Practise safe UPI habits, online banking precautions, QR code checks, and smart rules for everyday digital transactions.</p>
-            <a class="card-link" href="pages/payment-safety.html">Secure Your Payments &rarr;</a>
+            <span class="tag tag-blue" data-i18n="mod3_tag">Module 3</span>
+            <h3 data-i18n="mod3_h3">Digital Payment Safety</h3>
+            <p data-i18n="mod3_p">Practise safe UPI habits, online banking precautions, QR code checks, and smart rules for everyday digital transactions.</p>
+            <a class="card-link" href="pages/payment-safety.html" data-i18n="mod3_link">Secure Your Payments &rarr;</a>
           </article>
 
           <article class="card">
@@ -158,10 +165,10 @@
                 <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
               </svg>
             </div>
-            <span class="tag tag-blue">Module 4</span>
-            <h3>Social Media Safety</h3>
-            <p>Spot fake or cloned profiles, lock down personal information, and avoid malicious links on WhatsApp, Instagram, and Facebook.</p>
-            <a class="card-link" href="pages/social-media.html">Protect Your Profile &rarr;</a>
+            <span class="tag tag-blue" data-i18n="mod4_tag">Module 4</span>
+            <h3 data-i18n="mod4_h3">Social Media Safety</h3>
+            <p data-i18n="mod4_p">Spot fake or cloned profiles, lock down personal information, and avoid malicious links on WhatsApp, Instagram, and Facebook.</p>
+            <a class="card-link" href="pages/social-media.html" data-i18n="mod4_link">Protect Your Profile &rarr;</a>
           </article>
 
           <article class="card">
@@ -170,10 +177,10 @@
                 <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
               </svg>
             </div>
-            <span class="tag tag-safe">Module 5</span>
-            <h3>Cyber Safety Tips</h3>
-            <p>Build strong passwords, protect OTPs and PINs, browse safely, and enable Two-Factor Authentication (2FA) on your accounts.</p>
-            <a class="card-link" href="pages/safety-tips.html">Read Safety Tips &rarr;</a>
+            <span class="tag tag-safe" data-i18n="mod5_tag">Module 5</span>
+            <h3 data-i18n="mod5_h3">Cyber Safety Tips</h3>
+            <p data-i18n="mod5_p">Build strong passwords, protect OTPs and PINs, browse safely, and enable Two-Factor Authentication (2FA) on your accounts.</p>
+            <a class="card-link" href="pages/safety-tips.html" data-i18n="mod5_link">Read Safety Tips &rarr;</a>
           </article>
 
           <article class="card">
@@ -182,10 +189,10 @@
                 <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
               </svg>
             </div>
-            <span class="tag tag-warn">Module 6</span>
-            <h3>Awareness Quiz</h3>
-            <p>Test your knowledge with 10 real-world scenario questions, instant explanations, and a full final score summary.</p>
-            <a class="card-link" href="pages/quiz.html">Start the Quiz &rarr;</a>
+            <span class="tag tag-warn" data-i18n="mod6_tag">Module 6</span>
+            <h3 data-i18n="mod6_h3">Awareness Quiz</h3>
+            <p data-i18n="mod6_p">Test your knowledge with 10 real-world scenario questions, instant explanations, and a full final score summary.</p>
+            <a class="card-link" href="pages/quiz.html" data-i18n="mod6_link">Start the Quiz &rarr;</a>
           </article>
 
           <article class="card">
@@ -194,10 +201,10 @@
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
               </svg>
             </div>
-            <span class="tag tag-danger">Module 7</span>
-            <h3>Cybercrime Reporting</h3>
-            <p>Step-by-step instructions on acting within the Golden Hour, calling the 1930 helpline, and filing on cybercrime.gov.in.</p>
-            <a class="card-link" href="pages/report.html">How to Report Fraud &rarr;</a>
+            <span class="tag tag-danger" data-i18n="mod7_tag">Module 7</span>
+            <h3 data-i18n="mod7_h3">Cybercrime Reporting</h3>
+            <p data-i18n="mod7_p">Step-by-step instructions on acting within the Golden Hour, calling the 1930 helpline, and filing on cybercrime.gov.in.</p>
+            <a class="card-link" href="pages/report.html" data-i18n="mod7_link">How to Report Fraud &rarr;</a>
           </article>
         </div>
       </div>
@@ -207,29 +214,29 @@
     <section class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <h2>Important Cyber Safety Awareness Messages</h2>
-          <p>Share these simple reminders with your parents, grandparents, and friends.</p>
+          <h2 data-i18n="home_msg_h2">Important Cyber Safety Awareness Messages</h2>
+          <p data-i18n="home_msg_p">Share these simple reminders with your parents, grandparents, and friends.</p>
         </div>
 
         <div class="grid grid-2">
           <div class="callout callout-warn">
-            <h4>Beware of "Act Now or Account Blocked" Panic</h4>
-            <p>Scammers create fake urgency—claiming your electricity will be cut, your SIM will be blocked, or your bank KYC has expired. Real organizations give proper notice and never ask for OTPs over phone calls.</p>
+            <h4 data-i18n="home_msg1_h4">Beware of "Act Now or Account Blocked" Panic</h4>
+            <p data-i18n="home_msg1_p">Scammers create fake urgency—claiming your electricity will be cut, your SIM will be blocked, or your bank KYC has expired. Real organizations give proper notice and never ask for OTPs over phone calls.</p>
           </div>
           <div class="callout callout-danger">
-            <h4>"Digital Arrest" Does Not Exist in India</h4>
-            <p>If someone on a video call wears a uniform and claims you are under "digital arrest" or must transfer money to clear your name, hang up immediately. It is 100% a scam.</p>
+            <h4 data-i18n="home_msg2_h4">"Digital Arrest" Does Not Exist in India</h4>
+            <p data-i18n="home_msg2_p">If someone on a video call wears a uniform and claims you are under "digital arrest" or must transfer money to clear your name, hang up immediately. It is 100% a scam.</p>
           </div>
         </div>
 
         <div class="emergency-banner" style="margin-top: 2rem;">
           <div>
-            <h2>Victim of an Online Financial Scam? Act Within Minutes!</h2>
-            <p>Call the National Cybercrime Helpline <strong>1930</strong> immediately and submit a complaint on the official Government of India portal.</p>
+            <h2 data-i18n="home_emerg_h2">Victim of an Online Financial Scam? Act Within Minutes!</h2>
+            <p data-i18n-html="home_emerg_p">Call the National Cybercrime Helpline <strong>1930</strong> immediately and submit a complaint on the official Government of India portal.</p>
           </div>
           <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
-            <a href="pages/report.html" class="btn btn-primary">Step-by-Step Reporting Guide</a>
-            <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">Visit cybercrime.gov.in</a>
+            <a href="pages/report.html" class="btn btn-primary" data-i18n="home_emerg_btn1">Step-by-Step Reporting Guide</a>
+            <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light" data-i18n="home_emerg_btn2">Visit cybercrime.gov.in</a>
           </div>
         </div>
       </div>
@@ -240,37 +247,39 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3>CyberGuard India</h3>
-          <p style="font-size: 0.92rem; max-width: 42ch;">
+          <h3 data-i18n="brand_title">CyberGuard India</h3>
+          <p style="font-size: 0.92rem; max-width: 42ch;" data-i18n-html="footer_desc">
             An educational demo web application developed for the <strong>VTU Community Project (1BCP308)</strong> to promote cyber hygiene among college students and senior citizens.
           </p>
         </div>
         <div>
-          <h4>Modules</h4>
+          <h4 data-i18n="footer_modules">Modules</h4>
           <ul class="footer-links">
-            <li><a href="index.html">Home Page</a></li>
-            <li><a href="pages/scams.html">Types of Online Scams</a></li>
-            <li><a href="pages/payment-safety.html">Digital Payment Safety</a></li>
-            <li><a href="pages/social-media.html">Social Media Safety</a></li>
+            <li><a href="index.html" data-i18n="footer_link_home">Home Page</a></li>
+            <li><a href="pages/scams.html" data-i18n="footer_link_scams">Types of Online Scams</a></li>
+            <li><a href="pages/payment-safety.html" data-i18n="footer_link_payment">Digital Payment Safety</a></li>
+            <li><a href="pages/social-media.html" data-i18n="footer_link_social">Social Media Safety</a></li>
           </ul>
         </div>
         <div>
-          <h4>More Resources</h4>
+          <h4 data-i18n="footer_resources">More Resources</h4>
           <ul class="footer-links">
-            <li><a href="pages/safety-tips.html">Cyber Safety Tips</a></li>
-            <li><a href="pages/quiz.html">Awareness Quiz</a></li>
-            <li><a href="pages/report.html">Cybercrime Reporting (1930)</a></li>
-            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">cybercrime.gov.in (Official)</a></li>
+            <li><a href="pages/safety-tips.html" data-i18n="footer_link_tips">Cyber Safety Tips</a></li>
+            <li><a href="pages/quiz.html" data-i18n="footer_link_quiz">Awareness Quiz</a></li>
+            <li><a href="pages/report.html" data-i18n="footer_link_report">Cybercrime Reporting (1930)</a></li>
+            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" data-i18n="footer_link_portal">cybercrime.gov.in (Official)</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>Educational Demo &bull; VTU Community Project (1BCP308)</span>
-        <span>Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
+        <span data-i18n="footer_bottom_left">Educational Demo &bull; VTU Community Project (1BCP308)</span>
+        <span data-i18n-html="footer_bottom_right">Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
       </div>
     </div>
   </footer>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/voice-assistant.js"></script>
 </body>
 </html>

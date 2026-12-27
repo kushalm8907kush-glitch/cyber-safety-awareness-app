@@ -8,16 +8,16 @@
   <link rel="stylesheet" href="../css/styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
 
   <div class="top-helpline-bar">
     <div class="container">
       <div class="helpline-highlight">
         <span class="helpline-badge">1930</span>
-        <span>National Cyber Financial Fraud Helpline (India) &bull; Report at <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
+        <span><span data-i18n="top_helpline_text">National Cyber Financial Fraud Helpline (India) &bull; Report at</span> <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
       </div>
       <div class="a11y-controls">
-        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false">Larger Text (A+)</button>
+        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false" data-i18n="a11y_larger">Larger Text (A+)</button>
       </div>
     </div>
   </div>
@@ -32,141 +32,148 @@
           </svg>
         </span>
         <span class="brand-text">
-          <span class="brand-title">CyberGuard India</span>
-          <span class="brand-subtitle">VTU Community Project (1BCP308)</span>
+          <span class="brand-title" data-i18n="brand_title">CyberGuard India</span>
+          <span class="brand-subtitle" data-i18n="brand_subtitle">VTU Community Project (1BCP308)</span>
         </span>
       </a>
 
-      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
-        <span>Menu</span>
-      </button>
-
       <nav aria-label="Primary navigation">
         <ul id="navList" class="nav-list">
-          <li><a class="nav-link" href="../index.html">Home</a></li>
-          <li><a class="nav-link active" href="scams.html">Online Scams</a></li>
-          <li><a class="nav-link" href="payment-safety.html">Payment Safety</a></li>
-          <li><a class="nav-link" href="social-media.html">Social Media</a></li>
-          <li><a class="nav-link" href="safety-tips.html">Safety Tips</a></li>
-          <li><a class="nav-link" href="quiz.html">Quiz</a></li>
-          <li><a class="nav-link" href="report.html">Report Fraud</a></li>
+          <li><a class="nav-link" href="../index.html" data-i18n="nav_home">Home</a></li>
+          <li><a class="nav-link active" href="scams.html" data-i18n="nav_scams">Online Scams</a></li>
+          <li><a class="nav-link" href="payment-safety.html" data-i18n="nav_payment">Payment Safety</a></li>
+          <li><a class="nav-link" href="social-media.html" data-i18n="nav_social">Social Media</a></li>
+          <li><a class="nav-link" href="safety-tips.html" data-i18n="nav_tips">Safety Tips</a></li>
+          <li><a class="nav-link" href="quiz.html" data-i18n="nav_quiz">Quiz</a></li>
+          <li><a class="nav-link" href="report.html" data-i18n="nav_report">Report Fraud</a></li>
         </ul>
       </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+
+        <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
+          <span data-i18n="menu_btn">Menu</span>
+        </button>
+      </div>
     </div>
   </header>
 
   <section class="page-header">
     <div class="container">
-      <div class="breadcrumb"><a href="../index.html">Home</a> / Types of Online Scams</div>
-      <h1>Types of Online Scams</h1>
-      <p>Recognize the 6 most common digital frauds affecting students and senior citizens, with realistic examples and red flags to watch out for.</p>
+      <div class="breadcrumb" data-i18n-html="scams_bc"><a href="../index.html">Home</a> / Types of Online Scams</div>
+      <h1 data-i18n="scams_h1">Types of Online Scams</h1>
+      <p data-i18n="scams_p">Recognize the 6 most common digital frauds affecting students and senior citizens, with realistic examples and red flags to watch out for.</p>
     </div>
   </section>
 
   <main id="main-content" class="section">
     <div class="container">
       <div class="filter-bar" role="group" aria-label="Filter scams by target group">
-        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Scams (6)</button>
-        <button type="button" class="filter-btn" data-filter="financial" aria-pressed="false">Financial &amp; Banking</button>
-        <button type="button" class="filter-btn" data-filter="seniors" aria-pressed="false">Commonly Targeting Seniors</button>
-        <button type="button" class="filter-btn" data-filter="students" aria-pressed="false">Commonly Targeting Students</button>
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="filter_all">All Scams (6)</button>
+        <button type="button" class="filter-btn" data-filter="financial" aria-pressed="false" data-i18n="filter_financial">Financial &amp; Banking</button>
+        <button type="button" class="filter-btn" data-filter="seniors" aria-pressed="false" data-i18n="filter_seniors">Commonly Targeting Seniors</button>
+        <button type="button" class="filter-btn" data-filter="students" aria-pressed="false" data-i18n="filter_students">Commonly Targeting Students</button>
       </div>
 
       <div class="grid grid-2">
         <!-- 1. Phishing Attacks -->
         <article class="card" data-category="financial seniors students">
-          <span class="tag tag-danger">Scam 1 &bull; Links &amp; Messages</span>
-          <h3>Phishing Attacks</h3>
-          <p>Fake SMS, WhatsApp messages, or emails that pretend to be from your bank, electricity board, courier service, or college—trickily asking you to click a look-alike link and enter your password or card details.</p>
+          <span class="tag tag-danger" data-i18n="scam1_tag">Scam 1 &bull; Links &amp; Messages</span>
+          <h3 data-i18n="scam1_h3">Phishing Attacks</h3>
+          <p data-i18n="scam1_p">Fake SMS, WhatsApp messages, or emails that pretend to be from your bank, electricity board, courier service, or college—trickily asking you to click a look-alike link and enter your password or card details.</p>
           <div class="scam-example-box">
-            <strong>Realistic Example</strong>
-            "Dear Customer, your SBI YONO account will be suspended today. Update PAN immediately at http://sbi-kyc-help[.]in"
+            <strong data-i18n="example_label">Realistic Example</strong>
+            <span data-i18n="scam1_ex">"Dear Customer, your SBI YONO account will be suspended today. Update PAN immediately at http://sbi-kyc-help[.]in"</span>
           </div>
           <ul class="check-list">
-            <li>Always check the sender's address and exact website URL.</li>
-            <li>Never click shortened or unfamiliar links in urgent SMS messages.</li>
+            <li data-i18n="scam1_li1">Always check the sender's address and exact website URL.</li>
+            <li data-i18n="scam1_li2">Never click shortened or unfamiliar links in urgent SMS messages.</li>
           </ul>
         </article>
 
         <!-- 2. OTP Fraud -->
         <article class="card" data-category="financial seniors">
-          <span class="tag tag-danger">Scam 2 &bull; One-Time Passwords</span>
-          <h3>OTP Fraud</h3>
-          <p>Fraudsters call pretending to be bank staff, courier agents, or customer support. They make up an excuse—like cancelling a wrong order or updating KYC—to get you to read out the 6-digit OTP sent to your phone.</p>
+          <span class="tag tag-danger" data-i18n="scam2_tag">Scam 2 &bull; One-Time Passwords</span>
+          <h3 data-i18n="scam2_h3">OTP Fraud</h3>
+          <p data-i18n="scam2_p">Fraudsters call pretending to be bank staff, courier agents, or customer support. They make up an excuse—like cancelling a wrong order or updating KYC—to get you to read out the 6-digit OTP sent to your phone.</p>
           <div class="scam-example-box">
-            <strong>Realistic Example</strong>
-            "Sir, your parcel is stuck at the hub. Please share the 6-digit verification code sent to your SMS so we can deliver it."
+            <strong data-i18n="example_label">Realistic Example</strong>
+            <span data-i18n="scam2_ex">"Sir, your parcel is stuck at the hub. Please share the 6-digit verification code sent to your SMS so we can deliver it."</span>
           </div>
           <ul class="check-list">
-            <li>Read the full SMS carefully: banks clearly state what an OTP is for (e.g., debit of ₹15,000).</li>
-            <li>Never share an OTP or install screen-sharing apps like AnyDesk/TeamViewer for strangers.</li>
+            <li data-i18n="scam2_li1">Read the full SMS carefully: banks clearly state what an OTP is for (e.g., debit of ₹15,000).</li>
+            <li data-i18n="scam2_li2">Never share an OTP or install screen-sharing apps like AnyDesk/TeamViewer for strangers.</li>
           </ul>
         </article>
 
         <!-- 3. UPI Fraud -->
         <article class="card" data-category="financial students seniors">
-          <span class="tag tag-danger">Scam 3 &bull; Digital Payments</span>
-          <h3>UPI Fraud</h3>
-          <p>Scammers exploit people selling items online or paying at shops by sending a UPI "Collect Request" instead of paying, or sending a QR code claiming you must scan it and enter your PIN to <em>receive</em> money.</p>
+          <span class="tag tag-danger" data-i18n="scam3_tag">Scam 3 &bull; Digital Payments</span>
+          <h3 data-i18n="scam3_h3">UPI Fraud</h3>
+          <p data-i18n-html="scam3_p">Scammers exploit people selling items online or paying at shops by sending a UPI "Collect Request" instead of paying, or sending a QR code claiming you must scan it and enter your PIN to <em>receive</em> money.</p>
           <div class="scam-example-box">
-            <strong>Realistic Example</strong>
-            A buyer on OLX says: "I have sent ₹5,000. Just scan this QR code and enter your UPI PIN to accept the payment into your bank."
+            <strong data-i18n="example_label">Realistic Example</strong>
+            <span data-i18n="scam3_ex">A buyer on OLX says: "I have sent ₹5,000. Just scan this QR code and enter your UPI PIN to accept the payment into your bank."</span>
           </div>
           <ul class="check-list">
-            <li>A UPI PIN is ONLY required to send money—never to receive money.</li>
-            <li>Reject unknown "Collect / Pay" requests immediately.</li>
+            <li data-i18n="scam3_li1">A UPI PIN is ONLY required to send money—never to receive money.</li>
+            <li data-i18n="scam3_li2">Reject unknown "Collect / Pay" requests immediately.</li>
           </ul>
         </article>
 
         <!-- 4. Fake Phone Calls -->
         <article class="card" data-category="seniors financial">
-          <span class="tag tag-warn">Scam 4 &bull; Fear &amp; Urgency</span>
-          <h3>Fake Phone Calls (TRAI / Police / Bank)</h3>
-          <p>Automated or live calls claiming your mobile number will be disconnected in 2 hours, or that a parcel with illegal items was found in your name. They pressure seniors into staying on video calls ("digital arrest") and paying money.</p>
+          <span class="tag tag-warn" data-i18n="scam4_tag">Scam 4 &bull; Fear &amp; Urgency</span>
+          <h3 data-i18n="scam4_h3">Fake Phone Calls (TRAI / Police / Bank)</h3>
+          <p data-i18n="scam4_p">Automated or live calls claiming your mobile number will be disconnected in 2 hours, or that a parcel with illegal items was found in your name. They pressure seniors into staying on video calls ("digital arrest") and paying money.</p>
           <div class="scam-example-box">
-            <strong>Realistic Example</strong>
-            "This is Mumbai Crime Branch. Your Aadhaar is linked to money laundering. Stay on Skype and transfer ₹50,000 for verification."
+            <strong data-i18n="example_label">Realistic Example</strong>
+            <span data-i18n="scam4_ex">"This is Mumbai Crime Branch. Your Aadhaar is linked to money laundering. Stay on Skype and transfer ₹50,000 for verification."</span>
           </div>
           <ul class="check-list">
-            <li>Hang up immediately—there is no "digital arrest" under Indian law.</li>
-            <li>Talk to a family member before taking any action on a threatening call.</li>
+            <li data-i18n="scam4_li1">Hang up immediately—there is no "digital arrest" under Indian law.</li>
+            <li data-i18n="scam4_li2">Talk to a family member before taking any action on a threatening call.</li>
           </ul>
         </article>
 
         <!-- 5. Impersonation Scams -->
         <article class="card" data-category="seniors students">
-          <span class="tag tag-warn">Scam 5 &bull; Social Engineering</span>
-          <h3>Impersonation Scams</h3>
-          <p>Scammers copy a friend's, relative's, or college professor's profile photo on WhatsApp or Instagram and message you claiming they are in a sudden medical or travel emergency and need money urgently.</p>
+          <span class="tag tag-warn" data-i18n="scam5_tag">Scam 5 &bull; Social Engineering</span>
+          <h3 data-i18n="scam5_h3">Impersonation Scams</h3>
+          <p data-i18n="scam5_p">Scammers copy a friend's, relative's, or college professor's profile photo on WhatsApp or Instagram and message you claiming they are in a sudden medical or travel emergency and need money urgently.</p>
           <div class="scam-example-box">
-            <strong>Realistic Example</strong>
-            "Hi, my phone fell and I'm using a new number. I'm stuck at the hospital—please UPI ₹8,000 to this number right now, I'll return it tonight."
+            <strong data-i18n="example_label">Realistic Example</strong>
+            <span data-i18n="scam5_ex">"Hi, my phone fell and I'm using a new number. I'm stuck at the hospital—please UPI ₹8,000 to this number right now, I'll return it tonight."</span>
           </div>
           <ul class="check-list">
-            <li>Always call the person on their original saved phone number to verify.</li>
-            <li>Be suspicious if they refuse a voice call and insist on immediate UPI transfer.</li>
+            <li data-i18n="scam5_li1">Always call the person on their original saved phone number to verify.</li>
+            <li data-i18n="scam5_li2">Be suspicious if they refuse a voice call and insist on immediate UPI transfer.</li>
           </ul>
         </article>
 
         <!-- 6. Fake Scholarship & Internship Messages -->
         <article class="card" data-category="students">
-          <span class="tag tag-blue">Scam 6 &bull; Campus &amp; Career</span>
-          <h3>Fake Scholarship &amp; Internship Messages</h3>
-          <p>Messages circulated in student WhatsApp/Telegram groups offering guaranteed high-paying work-from-home internships, free laptops, or government/VTU scholarships—then demanding a "registration fee" or Aadhaar/bank details.</p>
+          <span class="tag tag-blue" data-i18n="scam6_tag">Scam 6 &bull; Campus &amp; Career</span>
+          <h3 data-i18n="scam6_h3">Fake Scholarship &amp; Internship Messages</h3>
+          <p data-i18n="scam6_p">Messages circulated in student WhatsApp/Telegram groups offering guaranteed high-paying work-from-home internships, free laptops, or government/VTU scholarships—then demanding a "registration fee" or Aadhaar/bank details.</p>
           <div class="scam-example-box">
-            <strong>Realistic Example</strong>
-            "Congrats! Selected for MNC Paid Internship (₹30,000/month). Pay ₹1,250 refundable security &amp; ID fee via UPI before 5 PM to confirm seat."
+            <strong data-i18n="example_label">Realistic Example</strong>
+            <span data-i18n="scam6_ex">"Congrats! Selected for MNC Paid Internship (₹30,000/month). Pay ₹1,250 refundable security &amp; ID fee via UPI before 5 PM to confirm seat."</span>
           </div>
           <ul class="check-list">
-            <li>Legitimate internships and scholarships never charge a registration fee via personal UPI.</li>
-            <li>Verify opportunities through your college placement cell or official government portals (e.g., NSP / SSP).</li>
+            <li data-i18n="scam6_li1">Legitimate internships and scholarships never charge a registration fee via personal UPI.</li>
+            <li data-i18n="scam6_li2">Verify opportunities through your college placement cell or official government portals (e.g., NSP / SSP).</li>
           </ul>
         </article>
       </div>
 
       <div class="callout callout-info" style="margin-top: 2rem;">
-        <h4>Educational Note</h4>
-        <p>These examples are static educational scenarios designed to help you recognize common scam patterns. Always verify suspicious messages independently and never share personal credentials.</p>
+        <h4 data-i18n="scams_edu_h4">Educational Note</h4>
+        <p data-i18n="scams_edu_p">These examples are static educational scenarios designed to help you recognize common scam patterns. Always verify suspicious messages independently and never share personal credentials.</p>
       </div>
     </div>
   </main>
@@ -175,37 +182,39 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3>CyberGuard India</h3>
-          <p style="font-size: 0.92rem; max-width: 42ch;">
+          <h3 data-i18n="brand_title">CyberGuard India</h3>
+          <p style="font-size: 0.92rem; max-width: 42ch;" data-i18n-html="footer_desc_short">
             An educational demo web application developed for the <strong>VTU Community Project (1BCP308)</strong>.
           </p>
         </div>
         <div>
-          <h4>Modules</h4>
+          <h4 data-i18n="footer_modules">Modules</h4>
           <ul class="footer-links">
-            <li><a href="../index.html">Home Page</a></li>
-            <li><a href="scams.html">Types of Online Scams</a></li>
-            <li><a href="payment-safety.html">Digital Payment Safety</a></li>
-            <li><a href="social-media.html">Social Media Safety</a></li>
+            <li><a href="../index.html" data-i18n="footer_link_home">Home Page</a></li>
+            <li><a href="scams.html" data-i18n="footer_link_scams">Types of Online Scams</a></li>
+            <li><a href="payment-safety.html" data-i18n="footer_link_payment">Digital Payment Safety</a></li>
+            <li><a href="social-media.html" data-i18n="footer_link_social">Social Media Safety</a></li>
           </ul>
         </div>
         <div>
-          <h4>More Resources</h4>
+          <h4 data-i18n="footer_resources">More Resources</h4>
           <ul class="footer-links">
-            <li><a href="safety-tips.html">Cyber Safety Tips</a></li>
-            <li><a href="quiz.html">Awareness Quiz</a></li>
-            <li><a href="report.html">Cybercrime Reporting (1930)</a></li>
-            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">cybercrime.gov.in (Official)</a></li>
+            <li><a href="safety-tips.html" data-i18n="footer_link_tips">Cyber Safety Tips</a></li>
+            <li><a href="quiz.html" data-i18n="footer_link_quiz">Awareness Quiz</a></li>
+            <li><a href="report.html" data-i18n="footer_link_report">Cybercrime Reporting (1930)</a></li>
+            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" data-i18n="footer_link_portal">cybercrime.gov.in (Official)</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>Educational Demo &bull; VTU Community Project (1BCP308)</span>
-        <span>Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
+        <span data-i18n="footer_bottom_left">Educational Demo &bull; VTU Community Project (1BCP308)</span>
+        <span data-i18n-html="footer_bottom_right">Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
       </div>
     </div>
   </footer>
 
+  <script src="../js/i18n.js"></script>
   <script src="../js/main.js"></script>
+  <script src="../js/voice-assistant.js"></script>
 </body>
 </html>
