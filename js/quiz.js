@@ -354,6 +354,21 @@
         if (currentIndex < quizData.length) {
           renderQuestion();
         } else {
+          try {
+            const key = "cyberSafetyImpactStats";
+            const st = JSON.parse(localStorage.getItem(key) || "{}");
+            st.quizAttempts = (Number(st.quizAttempts) || 0) + 1;
+            st.quizTotalPercent = (Number(st.quizTotalPercent) || 0) + Math.round((score / quizData.length) * 100);
+            st.missedTypes = st.missedTypes || {};
+            userAnswers.forEach(function (a) {
+              if (!a.isCorrect) {
+                const map = ["upi", "phishing", "digital_arrest", "job_scam", "otp", "payment", "impersonation", "passwords", "account_2fa", "reporting"];
+                const cat = map[a.questionIndex] || "other";
+                st.missedTypes[cat] = (Number(st.missedTypes[cat]) || 0) + 1;
+              }
+            });
+            localStorage.setItem(key, JSON.stringify(st));
+          } catch (e) {}
           renderResults();
         }
       });

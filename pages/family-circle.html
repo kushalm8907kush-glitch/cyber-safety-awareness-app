@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Family Safety Circle - Help children, parents, and senior citizens learn cyber safety together with clear consent and privacy controls." />
+  <title>Family Safety Circle | CyberGuard India</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
+
+  <div class="top-helpline-bar">
+    <div class="container">
+      <div class="helpline-highlight">
+        <span class="helpline-badge">1930</span>
+        <span><span data-i18n="top_helpline_text">National Cyber Financial Fraud Helpline (India) &bull; Report at</span> <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
+      </div>
+      <div class="a11y-controls">
+        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false" data-i18n="a11y_larger">Larger Text (A+)</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand_title">CyberGuard India</span>
+          <span class="brand-subtitle" data-i18n="brand_subtitle">VTU Community Project (1BCP308)</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul id="navList" class="nav-list">
+          <li><a class="nav-link" href="../index.html" data-i18n="nav_home">Home</a></li>
+          <li><a class="nav-link" href="scams.html" data-i18n="nav_scams">Online Scams</a></li>
+          <li><a class="nav-link" href="payment-safety.html" data-i18n="nav_payment">Payment Safety</a></li>
+          <li><a class="nav-link" href="social-media.html" data-i18n="nav_social">Social Media</a></li>
+          <li><a class="nav-link" href="safety-tips.html" data-i18n="nav_tips">Safety Tips</a></li>
+          <li><a class="nav-link" href="quiz.html" data-i18n="nav_quiz">Quiz</a></li>
+          <li><a class="nav-link" href="report.html" data-i18n="nav_report">Report Fraud</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+
+        <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
+          <span data-i18n="menu_btn">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb" data-i18n-html="fc_bc"><a href="../index.html">Home</a> / Family Safety Circle</div>
+      <h1 data-i18n="fc_h1">Family Safety Circle</h1>
+      <p data-i18n="fc_p">Help children, parents, and senior citizens learn cyber safety together—with clear consent, local-only privacy, and zero tracking.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="callout callout-safe" style="margin-top: 0; margin-bottom: 1.75rem;">
+        <p style="margin: 0;" data-i18n-html="fc_privacy_box">
+          <strong>Privacy &amp; Child Safety Guarantee:</strong> All Family Circle data stays <strong>only on this device</strong>. We never track messages, calls, or browsing activity, never claim to monitor or block scams on other apps, and never collect or expose children's personal contact details. You can delete the group anytime.
+        </p>
+      </div>
+
+      <!-- Optional Group Setup (Adult Holder) -->
+      <section id="fcSetupCard" class="card" style="max-width: 680px; margin: 0 auto;">
+        <h2 style="margin: 0 0 0.4rem; color: var(--navy-900);" data-i18n="fc_setup_h2">Create Optional Family Group (Adult Holder)</h2>
+        <p data-i18n="fc_setup_p">Confirm you are an adult account holder to create a local family learning circle.</p>
+
+        <form id="fcSetupForm" class="fc-form">
+          <input type="text" id="fcGroupNameInput" class="text-input" placeholder="Family Group Name (e.g. Rao Family Circle)" data-i18n-placeholder="fc_group_name_ph" />
+          <input type="text" id="fcAdultNameInput" class="text-input" placeholder="Adult Organizer Name (e.g. Parent / Guardian)" data-i18n-placeholder="fc_adult_name_ph" />
+          <label class="family-consent-row">
+            <input type="checkbox" id="fcAdultConfirmBox" />
+            <span data-i18n="fc_adult_confirm">I confirm I am an adult (18+) and consent to store this optional group locally on this device.</span>
+          </label>
+          <div id="fcSetupError" style="color: var(--danger-text); font-weight: 700; font-size: 0.9rem;" aria-live="polite"></div>
+          <button type="submit" class="btn btn-primary" data-i18n="fc_create_btn">Create Family Circle</button>
+        </form>
+      </section>
+
+      <!-- Active Family Circle Workspace -->
+      <div id="fcWorkspace" style="display: none;">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.25rem;">
+          <h2 id="fcGroupTitle" style="margin: 0; color: var(--navy-900);">Family Circle</h2>
+          <button type="button" id="fcDeleteGroupBtn" class="btn btn-danger" data-i18n="fc_delete_btn">Delete Family Group &amp; All Data</button>
+        </div>
+
+        <!-- Learning Progress Dashboard -->
+        <h3 style="margin: 0 0 0.75rem; color: var(--navy-800);" data-i18n="fc_dash_h2">Family Learning Progress Dashboard</h3>
+        <div id="fcDashboardStats" class="fc-dashboard-stats"></div>
+
+        <div class="grid grid-2">
+          <!-- Invite Trusted Family Members -->
+          <section class="card">
+            <h3 style="margin: 0 0 0.35rem;" data-i18n="fc_invite_h2">Invite Trusted Family Members</h3>
+            <p style="font-size: 0.92rem;" data-i18n="fc_invite_p">Children are added with a safe nickname only (no phone number or personal info stored).</p>
+
+            <form id="fcInviteForm" class="fc-form">
+              <input type="text" id="fcMemberName" class="text-input" placeholder="Member Nickname (e.g. Grandpa / Aarav)" data-i18n-placeholder="fc_member_name_ph" />
+              <select id="fcMemberRole" class="fc-select" aria-label="Member role">
+                <option value="adult" data-i18n="fc_role_adult">Adult / Parent</option>
+                <option value="senior" data-i18n="fc_role_senior">Senior Citizen</option>
+                <option value="child" data-i18n="fc_role_child">Child (Privacy-Protected)</option>
+              </select>
+              <input type="tel" id="fcMemberPhone" class="text-input" placeholder="Optional Trusted Phone (Adults/Seniors only)" data-i18n-placeholder="fc_member_phone_ph" />
+              <label class="family-consent-row">
+                <input type="checkbox" id="fcMemberConsent" />
+                <span data-i18n="fc_member_consent">Member consents to join this learning circle and share consented lesson/quiz progress.</span>
+              </label>
+              <div id="fcMemberError" style="color: var(--danger-text); font-weight: 700; font-size: 0.88rem;" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary" data-i18n="fc_add_member_btn">Add Family Member</button>
+            </form>
+
+            <div id="fcMemberList" class="fc-member-list"></div>
+          </section>
+
+          <!-- Emergency Contact Shortcut & Shared Tips -->
+          <div style="display: grid; gap: 1.4rem; align-content: start;">
+            <section class="card">
+              <h3 style="margin: 0 0 0.35rem;" data-i18n="fc_emerg_h2">Emergency Contact Shortcut</h3>
+              <p style="font-size: 0.92rem;" data-i18n="fc_emerg_p">Quick access to your consented trusted family contact and the official 1930 cybercrime helpline.</p>
+              <div id="fcEmergencyShortcut"></div>
+            </section>
+
+            <section class="card">
+              <h3 style="margin: 0 0 0.35rem;" data-i18n="fc_tips_h2">Share Educational Safety Tips</h3>
+              <p style="font-size: 0.92rem;" data-i18n="fc_tips_p">Share simple cyber hygiene reminders with your family.</p>
+              <form id="fcTipForm" class="input-group" style="margin: 0.4rem 0 0;">
+                <input type="text" id="fcTipInput" class="text-input" placeholder="Write a short safety tip..." data-i18n-placeholder="fc_tip_ph" />
+                <button type="submit" class="btn btn-primary" data-i18n="fc_share_tip_btn">Share Tip</button>
+              </form>
+              <div id="fcTipsList" class="fc-tips-list"></div>
+            </section>
+          </div>
+        </div>
+
+        <!-- Family Cyber Safety Checklist & Weekly Challenge -->
+        <div class="grid grid-2" style="margin-top: 1.5rem;">
+          <section class="card">
+            <h3 style="margin: 0 0 0.35rem;" data-i18n="fc_chk_h2">Family Cyber Safety Checklist</h3>
+            <p style="font-size: 0.92rem;" data-i18n="fc_chk_p">Work through these habits together as a family.</p>
+            <div style="display: grid; gap: 0.65rem;">
+              <label class="ea-checklist-item">
+                <input type="checkbox" data-fc-chk="0" />
+                <span data-i18n="fc_chk_1">Every adult and senior knows never to share OTPs, UPI PINs, or CVVs.</span>
+              </label>
+              <label class="ea-checklist-item">
+                <input type="checkbox" data-fc-chk="1" />
+                <span data-i18n="fc_chk_2">Two-Factor Authentication (2FA) is enabled on family email and WhatsApp accounts.</span>
+              </label>
+              <label class="ea-checklist-item">
+                <input type="checkbox" data-fc-chk="2" />
+                <span data-i18n="fc_chk_3">Children know to tell a parent immediately if a stranger messages or bullies them.</span>
+              </label>
+              <label class="ea-checklist-item">
+                <input type="checkbox" data-fc-chk="3" />
+                <span data-i18n="fc_chk_4">Everyone knows the 1930 helpline and https://cybercrime.gov.in/.</span>
+              </label>
+            </div>
+          </section>
+
+          <section class="card">
+            <h3 style="margin: 0 0 0.35rem;" data-i18n="fc_week_h2">Weekly Family Awareness Challenge</h3>
+            <p style="font-size: 0.92rem;" data-i18n="fc_week_p">Complete this week's 10-minute family activity together!</p>
+            <div id="fcWeeklyList" class="fc-member-list" style="margin-top: 0.25rem;"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-i18n="brand_title">CyberGuard India</h3>
+          <p style="font-size: 0.92rem; max-width: 42ch;" data-i18n-html="footer_desc_short">
+            An educational demo web application developed for the <strong>VTU Community Project (1BCP308)</strong>.
+          </p>
+        </div>
+        <div>
+          <h4 data-i18n="footer_modules">Modules</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="footer_link_home">Home Page</a></li>
+            <li><a href="scams.html" data-i18n="footer_link_scams">Types of Online Scams</a></li>
+            <li><a href="payment-safety.html" data-i18n="footer_link_payment">Digital Payment Safety</a></li>
+            <li><a href="social-media.html" data-i18n="footer_link_social">Social Media Safety</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer_resources">More Resources</h4>
+          <ul class="footer-links">
+            <li><a href="safety-tips.html" data-i18n="footer_link_tips">Cyber Safety Tips</a></li>
+            <li><a href="quiz.html" data-i18n="footer_link_quiz">Awareness Quiz</a></li>
+            <li><a href="report.html" data-i18n="footer_link_report">Cybercrime Reporting (1930)</a></li>
+            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" data-i18n="footer_link_portal">cybercrime.gov.in (Official)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer_bottom_left">Educational Demo &bull; VTU Community Project (1BCP308)</span>
+        <span data-i18n-html="footer_bottom_right">Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/family-circle.js"></script>
+  <script src="../js/voice-assistant.js"></script>
+</body>
+</html>

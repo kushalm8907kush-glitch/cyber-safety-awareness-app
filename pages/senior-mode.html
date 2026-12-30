@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Senior Citizen Protection Mode - Extra-large buttons, English & Kannada audio lessons, suspicious message simulator, 1930 emergency help, and trusted family contact shortcut." />
+  <title>Senior Citizen Protection Mode | CyberGuard India</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="senior-dashboard">
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
+
+  <div class="top-helpline-bar">
+    <div class="container">
+      <div class="helpline-highlight">
+        <span class="helpline-badge">1930</span>
+        <span><span data-i18n="top_helpline_text">National Cyber Financial Fraud Helpline (India) &bull; Report at</span> <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
+      </div>
+      <div class="a11y-controls">
+        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false" data-i18n="a11y_larger">Larger Text (A+)</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand_title">CyberGuard India</span>
+          <span class="brand-subtitle" data-i18n="brand_subtitle">VTU Community Project (1BCP308)</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul id="navList" class="nav-list">
+          <li><a class="nav-link" href="../index.html" data-i18n="nav_home">Home</a></li>
+          <li><a class="nav-link" href="scams.html" data-i18n="nav_scams">Online Scams</a></li>
+          <li><a class="nav-link" href="payment-safety.html" data-i18n="nav_payment">Payment Safety</a></li>
+          <li><a class="nav-link" href="social-media.html" data-i18n="nav_social">Social Media</a></li>
+          <li><a class="nav-link" href="safety-tips.html" data-i18n="nav_tips">Safety Tips</a></li>
+          <li><a class="nav-link" href="quiz.html" data-i18n="nav_quiz">Quiz</a></li>
+          <li><a class="nav-link" href="report.html" data-i18n="nav_report">Report Fraud</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+
+        <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
+          <span data-i18n="menu_btn">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="senior-hero">
+    <div class="container">
+      <div class="breadcrumb" style="color: #cbd5e1; margin-bottom: 0.6rem;" data-i18n-html="senior_bc"><a href="../index.html" style="color: #93c5fd;">Home</a> / Senior Citizen Protection Mode</div>
+      <h1 data-i18n="senior_h1">Senior Citizen Protection Mode</h1>
+      <p data-i18n="senior_p">Simple, large-text cyber safety dashboard with voice guidance in English and Kannada. Tap any speaker button to listen.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+        <button type="button" id="seniorWelcomeAudioBtn" class="btn-listen" data-i18n="senior_listen_welcome">🔊 Listen to Welcome Guide</button>
+        <button type="button" id="seniorStopAudioBtn" class="btn-listen btn-listen-stop" data-i18n="senior_stop_audio">⏹ Stop Audio</button>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <!-- Quick Action Cards: 1930 Emergency, Trusted Family Contact, Voice Guide -->
+    <div class="container">
+      <div class="senior-quick-actions">
+        <!-- Emergency 1930 Card -->
+        <section class="senior-action-card emergency" aria-label="Emergency Helpline">
+          <h2 data-i18n="senior_emerg_h2">Emergency Fraud Help: 1930</h2>
+          <p data-i18n="senior_emerg_p">Lost money to a scam call or UPI fraud? Call 1930 immediately.</p>
+          <a href="tel:1930" class="btn btn-danger btn-xl" data-i18n="senior_emerg_call">📞 Call 1930 Now</a>
+          <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-navy btn-xl" data-i18n="senior_emerg_portal">Open cybercrime.gov.in</a>
+        </section>
+
+        <!-- Trusted Family Contact Shortcut -->
+        <section class="senior-action-card family" aria-label="Trusted Family Contact">
+          <h2 data-i18n="senior_family_h2">Trusted Family Contact</h2>
+          <p data-i18n="senior_family_p">Save one trusted family member's number on this device for quick help.</p>
+
+          <div id="familyFormWrap">
+            <form id="familyContactForm" class="family-form">
+              <input type="text" id="familyNameInput" class="text-input" placeholder="Family Member Name (e.g. Son / Daughter)" data-i18n-placeholder="senior_family_name_ph" />
+              <input type="tel" id="familyPhoneInput" class="text-input" placeholder="Phone Number (e.g. 9876543210)" data-i18n-placeholder="senior_family_phone_ph" />
+              <label class="family-consent-row">
+                <input type="checkbox" id="familyConsentBox" />
+                <span data-i18n="senior_family_consent">I consent to save this contact locally on this device for quick emergency calling.</span>
+              </label>
+              <div id="familyError" style="color: #b91c1c; font-size: 0.9rem; font-weight: 700;" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary btn-xl" data-i18n="senior_family_save">Save Trusted Contact</button>
+            </form>
+          </div>
+
+          <div id="familySavedWrap" style="display: none;">
+            <p style="font-weight: 700; color: #065f46; margin-bottom: 0.65rem;" data-i18n="senior_family_saved_msg">Saved locally on this device. Tap below to call:</p>
+            <a id="familyCallBtn" href="tel:" class="btn btn-safe-choice btn-xl" style="margin-bottom: 0.6rem;">📞 Call Family</a>
+            <button type="button" id="familyRemoveBtn" class="btn btn-outline-navy" style="width: 100%;" data-i18n="senior_family_remove">Remove Contact</button>
+          </div>
+        </section>
+
+        <!-- Audio Voice Guide Card -->
+        <section class="senior-action-card" aria-label="Audio Voice Guide">
+          <h2 data-i18n="senior_guide_h2">Audio Voice Guide</h2>
+          <p data-i18n="senior_guide_p">Prefer listening instead of reading? Tap any 'Listen' button on this page, or open the Voice Assistant.</p>
+          <button type="button" id="seniorRulesAudioBtn" class="btn-listen btn-xl" data-i18n="senior_guide_btn">🔊 Listen to 3 Golden Rules</button>
+        </section>
+      </div>
+    </div>
+
+    <!-- 7 Separate Lessons -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="senior_lessons_h2">7 Simple Safety Lessons for Senior Citizens</h2>
+          <p data-i18n="senior_lessons_p">Tap 'Listen to Lesson' on any topic to hear the safety instructions clearly.</p>
+        </div>
+
+        <div id="seniorLessonsGrid" class="grid grid-2"></div>
+      </div>
+    </section>
+
+    <!-- Suspicious Message Learning Simulator -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header" style="text-align: center;">
+          <h2 data-i18n="senior_sim_h2">Suspicious Message Learning Simulator</h2>
+          <p style="margin: 0 auto;" data-i18n="senior_sim_p">Practise spotting fake messages safely. Read or listen to the message, then choose whether it is Safe or a Scam.</p>
+        </div>
+
+        <div class="simulator-box">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;">
+            <strong id="simMsgLabel" style="color: var(--navy-900); font-size: 1.05rem;">Message 1 of 5</strong>
+            <button type="button" id="simListenMsgBtn" class="btn-listen" data-i18n="senior_sim_listen_msg">🔊 Listen to Message</button>
+          </div>
+
+          <div id="simMsgText" class="simulator-msg-card"></div>
+
+          <div class="simulator-btn-row">
+            <button type="button" id="simSafeBtn" class="btn btn-safe-choice btn-xl" data-i18n="senior_sim_safe_btn">✓ Safe Message</button>
+            <button type="button" id="simScamBtn" class="btn btn-scam-choice btn-xl" data-i18n="senior_sim_scam_btn">⚠ Scam / Fraud</button>
+          </div>
+
+          <div id="simFeedback" class="simulator-feedback" aria-live="polite"></div>
+
+          <div style="margin-top: 1.1rem; display: flex; justify-content: flex-end;">
+            <button type="button" id="simNextBtn" class="btn btn-primary btn-xl" style="display: none; width: auto;" data-i18n="senior_sim_next">Next Message &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step-by-Step Guide for Victims of Financial Fraud -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="senior_victim_h2">Step-by-Step Guide if You Are Cheated</h2>
+          <p data-i18n="senior_victim_p">Do not panic or feel ashamed. Follow these 4 calm steps right away.</p>
+        </div>
+
+        <div class="grid grid-2">
+          <article class="victim-step-card">
+            <span class="victim-step-num">1</span>
+            <h3 style="margin: 0;" data-i18n="senior_v1_h3">Step 1: Call 1930 Immediately</h3>
+            <p style="margin: 0;" data-i18n="senior_v1_p">Dial 1930 within the first hour (Golden Hour). Tell them the time, amount, and UPI/bank transaction ID.</p>
+            <button type="button" class="btn-listen" data-victim-step="1" data-i18n="senior_listen_step">🔊 Listen to Step</button>
+          </article>
+
+          <article class="victim-step-card">
+            <span class="victim-step-num">2</span>
+            <h3 style="margin: 0;" data-i18n="senior_v2_h3">Step 2: Call Your Bank to Block</h3>
+            <p style="margin: 0;" data-i18n="senior_v2_p">Call your bank's official helpline (on the back of your card or passbook) to block your card, UPI, or net banking.</p>
+            <button type="button" class="btn-listen" data-victim-step="2" data-i18n="senior_listen_step">🔊 Listen to Step</button>
+          </article>
+
+          <article class="victim-step-card">
+            <span class="victim-step-num">3</span>
+            <h3 style="margin: 0;" data-i18n="senior_v3_h3">Step 3: Save All Evidence</h3>
+            <p style="margin: 0;" data-i18n="senior_v3_p">Do not delete SMS messages, WhatsApp chats, or call logs. Ask a family member to take screenshots.</p>
+            <button type="button" class="btn-listen" data-victim-step="3" data-i18n="senior_listen_step">🔊 Listen to Step</button>
+          </article>
+
+          <article class="victim-step-card">
+            <span class="victim-step-num">4</span>
+            <h3 style="margin: 0;" data-i18n="senior_v4_h3">Step 4: File Official Complaint</h3>
+            <p style="margin: 0;" data-i18n="senior_v4_p">Submit a complaint at https://cybercrime.gov.in/ or visit your nearest police station with your acknowledgement number.</p>
+            <button type="button" class="btn-listen" data-victim-step="4" data-i18n="senior_listen_step">🔊 Listen to Step</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-i18n="brand_title">CyberGuard India</h3>
+          <p style="font-size: 0.92rem; max-width: 42ch;" data-i18n-html="footer_desc_short">
+            An educational demo web application developed for the <strong>VTU Community Project (1BCP308)</strong>.
+          </p>
+        </div>
+        <div>
+          <h4 data-i18n="footer_modules">Modules</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="footer_link_home">Home Page</a></li>
+            <li><a href="scams.html" data-i18n="footer_link_scams">Types of Online Scams</a></li>
+            <li><a href="payment-safety.html" data-i18n="footer_link_payment">Digital Payment Safety</a></li>
+            <li><a href="social-media.html" data-i18n="footer_link_social">Social Media Safety</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer_resources">More Resources</h4>
+          <ul class="footer-links">
+            <li><a href="safety-tips.html" data-i18n="footer_link_tips">Cyber Safety Tips</a></li>
+            <li><a href="quiz.html" data-i18n="footer_link_quiz">Awareness Quiz</a></li>
+            <li><a href="report.html" data-i18n="footer_link_report">Cybercrime Reporting (1930)</a></li>
+            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" data-i18n="footer_link_portal">cybercrime.gov.in (Official)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer_bottom_left">Educational Demo &bull; VTU Community Project (1BCP308)</span>
+        <span data-i18n-html="footer_bottom_right">Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/senior-mode.js"></script>
+  <script src="../js/voice-assistant.js"></script>
+</body>
+</html>

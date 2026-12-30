@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cyber Safety Impact Dashboard - Learning progress, engagement charts, achievement badges, downloadable certificates, and anonymized community awareness report." />
+  <title>Cyber Safety Impact Dashboard | CyberGuard India</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
+
+  <div class="top-helpline-bar">
+    <div class="container">
+      <div class="helpline-highlight">
+        <span class="helpline-badge">1930</span>
+        <span><span data-i18n="top_helpline_text">National Cyber Financial Fraud Helpline (India) &bull; Report at</span> <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
+      </div>
+      <div class="a11y-controls">
+        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false" data-i18n="a11y_larger">Larger Text (A+)</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand_title">CyberGuard India</span>
+          <span class="brand-subtitle" data-i18n="brand_subtitle">VTU Community Project (1BCP308)</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul id="navList" class="nav-list">
+          <li><a class="nav-link" href="../index.html" data-i18n="nav_home">Home</a></li>
+          <li><a class="nav-link" href="scams.html" data-i18n="nav_scams">Online Scams</a></li>
+          <li><a class="nav-link" href="payment-safety.html" data-i18n="nav_payment">Payment Safety</a></li>
+          <li><a class="nav-link" href="social-media.html" data-i18n="nav_social">Social Media</a></li>
+          <li><a class="nav-link" href="safety-tips.html" data-i18n="nav_tips">Safety Tips</a></li>
+          <li><a class="nav-link" href="quiz.html" data-i18n="nav_quiz">Quiz</a></li>
+          <li><a class="nav-link" href="report.html" data-i18n="nav_report">Report Fraud</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+
+        <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
+          <span data-i18n="menu_btn">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb" data-i18n-html="imp_bc"><a href="../index.html">Home</a> / Cyber Safety Impact Dashboard</div>
+      <h1 data-i18n="imp_h1">Cyber Safety Impact Dashboard</h1>
+      <p data-i18n="imp_p">Track your educational engagement across all modules, view anonymized community baseline data, complete daily/weekly challenges, and download your completion certificate.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="callout callout-info" style="margin-top: 0; margin-bottom: 1.75rem;">
+        <p style="margin: 0;" data-i18n-html="imp_transparency_note">
+          <strong>Data Transparency Notice:</strong> Metrics marked <strong>Your Device Activity</strong> reflect your actual local usage in this browser. Metrics marked <strong>Sample Demo Cohort</strong> are anonymized educational baseline figures for college presentation—we never invent real-world money-saved claims or expose personal information.
+        </p>
+      </div>
+
+      <!-- KPI Cards -->
+      <div id="impactKpiGrid" class="impact-kpi-grid"></div>
+
+      <!-- Charts & Module Progress -->
+      <div class="grid grid-2">
+        <section class="card">
+          <h2 style="margin: 0 0 0.5rem; font-size: 1.2rem; color: var(--navy-900);" data-i18n="imp_modules_h2">Senior Citizen &amp; Children Module Progress</h2>
+          <div id="impactModuleBars" class="chart-bars"></div>
+        </section>
+
+        <section class="card">
+          <h2 style="margin: 0 0 0.5rem; font-size: 1.2rem; color: var(--navy-900);" data-i18n="imp_charts_h2">Educational Engagement Chart</h2>
+          <div id="impactEngagementChart" class="chart-bars"></div>
+        </section>
+      </div>
+
+      <!-- Misunderstood Scam Types & Challenges -->
+      <div class="grid grid-2" style="margin-top: 1.5rem;">
+        <section class="card">
+          <h2 style="margin: 0 0 0.5rem; font-size: 1.2rem; color: var(--navy-900);" data-i18n="imp_misunderstood_h2">Commonly Misunderstood Scam Types</h2>
+          <div id="impactMisunderstoodChart"></div>
+        </section>
+
+        <section class="card">
+          <h2 style="margin: 0 0 0.5rem; font-size: 1.2rem; color: var(--navy-900);" data-i18n="imp_challenges_h2">Daily &amp; Weekly Awareness Challenges</h2>
+          <div id="impactChallengesList" style="display: grid; gap: 0.65rem; margin-top: 0.5rem;"></div>
+        </section>
+      </div>
+
+      <!-- Achievement Badges -->
+      <section class="badges-bar">
+        <h2 style="margin: 0; color: var(--navy-900);" data-i18n="imp_badges_h2">Achievement Badges</h2>
+        <div id="impactBadgesGrid" class="badges-grid"></div>
+      </section>
+
+      <!-- Downloadable Completion Certificate -->
+      <section class="card" style="margin-top: 1.75rem;">
+        <h2 style="margin: 0 0 0.35rem; color: var(--navy-900);" data-i18n="imp_cert_h2">Downloadable Completion Certificate</h2>
+        <p data-i18n="imp_cert_p">Enter an optional display name (or keep 'CyberGuard Learner') to generate and download your local completion certificate as a PNG image.</p>
+
+        <div class="input-group ea-no-print">
+          <input type="text" id="certNameInput" class="text-input" placeholder="Display Name (Optional, e.g. CyberGuard Learner)" data-i18n-placeholder="imp_cert_name_ph" />
+          <button type="button" id="certGenBtn" class="btn btn-outline-navy" data-i18n="imp_cert_gen_btn">Update Certificate</button>
+          <button type="button" id="certDlBtn" class="btn btn-primary" data-i18n="imp_cert_dl_btn">Download Certificate (PNG)</button>
+        </div>
+
+        <div class="cert-preview-wrap">
+          <canvas id="certCanvas" class="cert-canvas" width="900" height="460" aria-label="Completion certificate preview"></canvas>
+        </div>
+      </section>
+
+      <!-- Anonymized Community Awareness Report -->
+      <section class="card" style="margin-top: 1.75rem;">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem;">
+          <div>
+            <h2 style="margin: 0 0 0.25rem; color: var(--navy-900);" data-i18n="imp_report_h2">Anonymized Community Awareness Report</h2>
+            <p style="margin: 0;" data-i18n="imp_report_p">Zero personal information is included. Export or print this anonymized educational summary for your VTU Community Project (1BCP308) presentation.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;" class="ea-no-print">
+            <button type="button" id="reportDlBtn" class="btn btn-primary" data-i18n="imp_report_dl_btn">Download Anonymized Report (JSON)</button>
+            <button type="button" id="reportPrintBtn" class="btn btn-outline-navy" data-i18n="imp_report_print_btn">Print Dashboard</button>
+          </div>
+        </div>
+        <pre id="impactReportSummary" style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 1rem; overflow-x: auto; font-size: 0.85rem; margin: 0;"></pre>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-i18n="brand_title">CyberGuard India</h3>
+          <p style="font-size: 0.92rem; max-width: 42ch;" data-i18n-html="footer_desc_short">
+            An educational demo web application developed for the <strong>VTU Community Project (1BCP308)</strong>.
+          </p>
+        </div>
+        <div>
+          <h4 data-i18n="footer_modules">Modules</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="footer_link_home">Home Page</a></li>
+            <li><a href="scams.html" data-i18n="footer_link_scams">Types of Online Scams</a></li>
+            <li><a href="payment-safety.html" data-i18n="footer_link_payment">Digital Payment Safety</a></li>
+            <li><a href="social-media.html" data-i18n="footer_link_social">Social Media Safety</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer_resources">More Resources</h4>
+          <ul class="footer-links">
+            <li><a href="safety-tips.html" data-i18n="footer_link_tips">Cyber Safety Tips</a></li>
+            <li><a href="quiz.html" data-i18n="footer_link_quiz">Awareness Quiz</a></li>
+            <li><a href="report.html" data-i18n="footer_link_report">Cybercrime Reporting (1930)</a></li>
+            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" data-i18n="footer_link_portal">cybercrime.gov.in (Official)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer_bottom_left">Educational Demo &bull; VTU Community Project (1BCP308)</span>
+        <span data-i18n-html="footer_bottom_right">Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/impact-dashboard.js"></script>
+  <script src="../js/voice-assistant.js"></script>
+</body>
+</html>

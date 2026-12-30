@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cyber Fraud Emergency Assistant - Immediate step-by-step guidance for UPI, bank, OTP, card fraud, suspicious calls, hacked social media, and cyberbullying." />
+  <title>Cyber Fraud Emergency Assistant | CyberGuard India</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip_link">Skip to main content</a>
+
+  <div class="top-helpline-bar">
+    <div class="container">
+      <div class="helpline-highlight">
+        <span class="helpline-badge">1930</span>
+        <span><span data-i18n="top_helpline_text">National Cyber Financial Fraud Helpline (India) &bull; Report at</span> <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" style="color: #93c5fd; text-decoration: underline;">cybercrime.gov.in</a></span>
+      </div>
+      <div class="a11y-controls">
+        <button type="button" id="textSizeBtn" class="text-size-btn" aria-pressed="false" data-i18n="a11y_larger">Larger Text (A+)</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="../index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brand_title">CyberGuard India</span>
+          <span class="brand-subtitle" data-i18n="brand_subtitle">VTU Community Project (1BCP308)</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul id="navList" class="nav-list">
+          <li><a class="nav-link" href="../index.html" data-i18n="nav_home">Home</a></li>
+          <li><a class="nav-link" href="scams.html" data-i18n="nav_scams">Online Scams</a></li>
+          <li><a class="nav-link" href="payment-safety.html" data-i18n="nav_payment">Payment Safety</a></li>
+          <li><a class="nav-link" href="social-media.html" data-i18n="nav_social">Social Media</a></li>
+          <li><a class="nav-link" href="safety-tips.html" data-i18n="nav_tips">Safety Tips</a></li>
+          <li><a class="nav-link" href="quiz.html" data-i18n="nav_quiz">Quiz</a></li>
+          <li><a class="nav-link active" href="report.html" data-i18n="nav_report">Report Fraud</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button>
+        </div>
+
+        <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">
+          <span data-i18n="menu_btn">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb" data-i18n-html="ea_bc"><a href="../index.html">Home</a> / Cyber Fraud Emergency Assistant</div>
+      <h1 data-i18n="ea_h1">Cyber Fraud Emergency Assistant</h1>
+      <p data-i18n="ea_p">Select what happened below to get immediate, step-by-step safety instructions, evidence preservation tips, and official Indian reporting channels.</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="callout callout-warn" style="margin-top: 0; margin-bottom: 1.5rem;">
+        <p style="margin: 0;" data-i18n-html="ea_disclaimer">
+          <strong>Important Notice:</strong> This assistant provides <strong>educational guidance</strong>—it is not an official police or bank reporting system. We never ask for your passwords, PINs, OTPs, or CVVs, and we cannot guarantee money recovery. Act fast via official channels below.
+        </p>
+      </div>
+
+      <div class="ea-toolbar ea-no-print">
+        <h2 style="margin: 0; color: var(--navy-900);" data-i18n="ea_select_h2">1. Select Type of Incident</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+          <button type="button" id="eaLargeTextBtn" class="btn btn-outline-navy" data-i18n="ea_large_text_btn">🔍 Large Text for Seniors (A+)</button>
+          <button type="button" id="eaPrintBtn" class="btn btn-primary" data-i18n="ea_print_btn">🖨️ Print Emergency Checklist</button>
+        </div>
+      </div>
+
+      <div id="incidentGrid" class="incident-grid" role="group" aria-label="Incident type selector"></div>
+
+      <div id="incidentGuidePanel"></div>
+
+      <!-- Printable Emergency Checklist -->
+      <section class="card" style="margin-top: 2rem;">
+        <h2 style="margin: 0 0 0.35rem; color: var(--navy-900);" data-i18n="ea_checklist_h2">Printable Emergency Action Checklist</h2>
+        <p style="margin: 0 0 1rem; color: var(--text-muted);" data-i18n="ea_checklist_p">Tick each step as you complete it, or click Print to keep a paper copy.</p>
+
+        <div style="display: grid; gap: 0.65rem;">
+          <label class="ea-checklist-item">
+            <input type="checkbox" />
+            <span data-i18n="ea_chk_1">Stopped all communication with the suspected scammer and did NOT share any OTP, PIN, or CVV.</span>
+          </label>
+          <label class="ea-checklist-item">
+            <input type="checkbox" />
+            <span data-i18n="ea_chk_2">Called 1930 (for financial fraud) and noted the complaint/acknowledgement number.</span>
+          </label>
+          <label class="ea-checklist-item">
+            <input type="checkbox" />
+            <span data-i18n="ea_chk_3">Filed an official report on https://cybercrime.gov.in/.</span>
+          </label>
+          <label class="ea-checklist-item">
+            <input type="checkbox" />
+            <span data-i18n="ea_chk_4">Contacted my bank using the official number on the back of my card/passbook to block card/UPI.</span>
+          </label>
+          <label class="ea-checklist-item">
+            <input type="checkbox" />
+            <span data-i18n="ea_chk_5">Saved screenshots, transaction IDs (UTR), scammer phone number/UPI ID, and bank alert SMS.</span>
+          </label>
+          <label class="ea-checklist-item">
+            <input type="checkbox" />
+            <span data-i18n="ea_chk_6">Changed compromised passwords on a clean device and enabled Two-Factor Authentication (2FA).</span>
+          </label>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-i18n="brand_title">CyberGuard India</h3>
+          <p style="font-size: 0.92rem; max-width: 42ch;" data-i18n-html="footer_desc_short">
+            An educational demo web application developed for the <strong>VTU Community Project (1BCP308)</strong>.
+          </p>
+        </div>
+        <div>
+          <h4 data-i18n="footer_modules">Modules</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html" data-i18n="footer_link_home">Home Page</a></li>
+            <li><a href="scams.html" data-i18n="footer_link_scams">Types of Online Scams</a></li>
+            <li><a href="payment-safety.html" data-i18n="footer_link_payment">Digital Payment Safety</a></li>
+            <li><a href="social-media.html" data-i18n="footer_link_social">Social Media Safety</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer_resources">More Resources</h4>
+          <ul class="footer-links">
+            <li><a href="safety-tips.html" data-i18n="footer_link_tips">Cyber Safety Tips</a></li>
+            <li><a href="quiz.html" data-i18n="footer_link_quiz">Awareness Quiz</a></li>
+            <li><a href="report.html" data-i18n="footer_link_report">Cybercrime Reporting (1930)</a></li>
+            <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" data-i18n="footer_link_portal">cybercrime.gov.in (Official)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer_bottom_left">Educational Demo &bull; VTU Community Project (1BCP308)</span>
+        <span data-i18n-html="footer_bottom_right">Helpline: <strong>1930</strong> &bull; Portal: <strong>https://cybercrime.gov.in/</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/emergency-assistant.js"></script>
+  <script src="../js/voice-assistant.js"></script>
+</body>
+</html>

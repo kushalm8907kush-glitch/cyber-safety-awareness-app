@@ -1,43 +1,59 @@
-# Cyber Safety and Digital Fraud Awareness App
+# CyberGuard India 2.0 — Cyber Safety & Digital Fraud Awareness Platform
 
 **VTU Community Project (Course Code: 1BCP308)**
 
-An educational web application built with pure **HTML, CSS, and JavaScript** to help **college students** and **senior citizens** understand common online scams, protect digital payments, secure social media accounts, and know how to report cybercrime in India.
+An interactive, bilingual (**English** & **ಕನ್ನಡ**) cyber safety education and fraud protection platform built for **college students, children, parents, and senior citizens** using HTML5, CSS3, Vanilla JavaScript, and a Vercel Serverless API (`/api/analyze-scam`).
 
 ## Project Folder Structure
 
 ```text
-├── index.html                  # Module 1: Home Page
+├── index.html                      # Home Page & Navigation Hub
 ├── pages/
-│   ├── scams.html              # Module 2: Types of Online Scams
-│   ├── payment-safety.html     # Module 3: Digital Payment Safety
-│   ├── social-media.html       # Module 4: Social Media Safety
-│   ├── safety-tips.html        # Module 5: Cyber Safety Tips
-│   ├── quiz.html               # Module 6: Awareness Quiz
-│   └── report.html             # Module 7: Cybercrime Reporting
+│   ├── scams.html                  # Types of Online Scams (6 categories + filters)
+│   ├── payment-safety.html         # Digital Payment Safety (UPI, Net Banking, FAQs)
+│   ├── social-media.html           # Social Media Safety & Privacy Checklists
+│   ├── safety-tips.html            # Cyber Safety Tips & Local Password Strength Tool
+│   ├── quiz.html                   # 10-Question Bilingual Awareness Quiz
+│   ├── report.html                 # Cybercrime Reporting Guide (1930 & cybercrime.gov.in)
+│   ├── senior-mode.html            # Senior Citizen Protection Mode (Audio + 7 Lessons + Simulator + Family Shortcut)
+│   ├── kids-zone.html              # Kids Cyber Safety Zone (Mascots + 7 Lessons + Spot the Scam + Quiz + Badges)
+│   ├── scam-detector.html          # AI Scam Detector (Server API + Transparent Rule-Based Fallback)
+│   ├── fraud-simulator.html        # Real-Life Cyber Fraud Simulator (10 Scenarios, Adults & Kids Levels)
+│   ├── emergency-assistant.html    # Cyber Fraud Emergency Assistant (7 Incidents + Printable Checklist)
+│   ├── family-circle.html          # Family Safety Circle (Consent-Based, Local-Only, Child-Safe)
+│   └── impact-dashboard.html       # Cyber Safety Impact Dashboard (Charts, Badges, PNG Certificate, Report)
+├── api/
+│   └── analyze-scam.js             # Vercel Serverless Function (Gemini/OpenAI optional + rule-based fallback)
 ├── css/
-│   └── styles.css              # Shared cybersecurity theme, layout & accessibility styles
+│   └── styles.css                  # Shared responsive cybersecurity theme, Senior/Kids & Print styles
 ├── js/
-│   ├── main.js                 # Navigation, Larger Text (A+) toggle, filters, accordions & local password demo
-│   └── quiz.js                 # Interactive 10-question Awareness Quiz & scoring engine
-└── README.md                   # Project documentation
+│   ├── i18n.js                     # Live English & Kannada translation engine (localStorage persisted)
+│   ├── main.js                     # Navigation, Larger Text (A+), filters, accordions, password demo
+│   ├── quiz.js                     # Bilingual 10-question quiz engine
+│   ├── voice-assistant.js          # Floating bilingual Voice Assistant (Web Speech API + text fallback)
+│   ├── senior-mode.js              # Senior Citizen Protection Mode controller
+│   ├── kids-zone.js                # Kids Cyber Safety Zone controller
+│   ├── scam-engine.js              # Shared transparent rule-based scam detection & input sanitization
+│   ├── scam-detector.js            # AI Scam Detector frontend controller
+│   ├── fraud-simulator.js          # 10-scenario Real-Life Cyber Fraud Simulator
+│   ├── emergency-assistant.js      # Incident-specific Emergency Assistant
+│   ├── family-circle.js            # Consent-based Family Safety Circle
+│   └── impact-dashboard.js         # Analytics charts, PNG certificate generator & anonymized report
+├── tests/
+│   ├── scam-detector.test.js       # Unit & API handler tests (13 tests)
+│   └── integration.test.js         # Live HTTP & API round-trip tests
+├── vercel.json                     # Vercel static + serverless deployment config
+├── .env.example                    # Optional GEMINI_API_KEY / OPENAI_API_KEY template
+└── README.md
 ```
 
-## Implemented Modules
+## Running Tests & Local Server
 
-1. **Home Page (`index.html`)** — Landing page, project introduction, navigation to all modules, and key cyber safety messages.
-2. **Types of Online Scams (`pages/scams.html`)** — Phishing attacks, OTP fraud, UPI fraud, fake phone calls, impersonation scams, and fake scholarship/internship messages with audience filters.
-3. **Digital Payment Safety (`pages/payment-safety.html`)** — UPI safety, online banking precautions, safe transaction practices, Do's & Don'ts, and FAQ accordions.
-4. **Social Media Safety (`pages/social-media.html`)** — Identifying fake profiles, protecting personal information, avoiding suspicious links, and platform privacy checklists.
-5. **Cyber Safety Tips (`pages/safety-tips.html`)** — Strong password practices, never sharing OTPs or PINs, safe browsing, account security (2FA), and a local educational password strength demonstrator.
-6. **Awareness Quiz (`pages/quiz.html`)** — 10 multiple-choice questions with interactive answer selection, score calculation, explanations, and a final result summary with answer review.
-7. **Cybercrime Reporting (`pages/report.html`)** — Step-by-step reporting guide, evidence checklist, the **1930** cyber financial fraud helpline, and a direct link to [https://cybercrime.gov.in/](https://cybercrime.gov.in/).
+```powershell
+# Run automated unit, API, and HTTP integration tests
+node tests/scam-detector.test.js
+node tests/integration.test.js
 
-## Running Locally
-
-- Open `index.html` directly in any modern web browser, **or**
-- Serve locally using Python:
-  ```powershell
-  python -m http.server 8000
-  ```
-  and visit `http://localhost:8000`.
+# Serve locally
+python -m http.server 8000
+```
